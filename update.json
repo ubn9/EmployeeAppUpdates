@@ -1,0 +1,12 @@
+{
+  "latestVersionName": "1.0",
+  "latestVersionCode": 1,
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/ubn9/EmployeeAppUpdates/releases/latest/download/app-release.apk",
+  "changelog": [
+    "Fixed admin dashboard navigation",
+    "Added rewards and penalties shortcuts",
+    "Improved employee identifier handling"
+  ]
+}
